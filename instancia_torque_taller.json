@@ -1,0 +1,248 @@
+{
+  "profile": {
+    "name": "Torque Taller",
+    "title": "Mecánica Automotriz Multimarca",
+    "description": "Calidad y rapidez a tu servicio. Especialistas en mantenimiento preventivo y correctivo con más de 12 años de experiencia brindando soluciones confiables para tu vehículo.",
+    "image": "/assets/images/profile/profile.jpg",
+    "phone": "+593939950529",
+    "website": ""
+  },
+  "contact": [
+    {
+      "type": "phone",
+      "icon": "/assets/icons/call.png",
+      "text": "Llamar",
+      "action": "tel:+593939950529"
+    },
+    {
+      "type": "email",
+      "icon": "/assets/icons/email.png",
+      "text": "Email",
+      "action": "mailto:torquetallerautomotrizec@gmail.com"
+    },
+    {
+      "type": "whatsapp",
+      "icon": "/assets/icons/whatsapp.png",
+      "text": "WhatsApp",
+      "action": "https://wa.me/593939950529?text=Hola%20Torque%20Taller,%20quisiera%20más%20información%20sobre%20sus%20servicios%20mecánicos."
+    },
+    {
+      "type": "location",
+      "icon": "/assets/icons/location.png",
+      "text": "Ubicación",
+      "address": "Gral. Eloy Alfaro 760 PB Aurora Estrada, San Juan Cumbayá, Cumbayá, Ecuador",
+      "hours": "Lunes a Sábado 8h00 a 18h00",
+      "googleMapsLink": "https://maps.app.goo.gl/qvYVE9Ec6vTrZPAMA"
+    }
+  ],
+  "socialLinks": [
+    {
+      "type": "facebook",
+      "icon": "facebook.png",
+      "url": "https://www.facebook.com/torquetallerec",
+      "text": "Facebook"
+    },
+    {
+      "type": "instagram",
+      "icon": "instagram.png",
+      "url": "https://www.instagram.com/torquetallerec/",
+      "text": "Instagram"
+    },
+    {
+      "type": "tiktok",
+      "icon": "tiktok.png",
+      "url": "https://www.tiktok.com/@torquetallerec/",
+      "text": "TikTok"
+    }
+  ],
+  "products": [
+    {
+      "title": "ABC de Motor",
+      "type": "image",
+      "image": "/assets/images/services/motor.jpg",
+      "description": [
+        "Diagnóstico y ajuste completo del motor.",
+        "Cambio de bujías, filtros y aceites.",
+        "Verificación de presión y consumo de combustible.",
+        "Revisión de correas y componentes esenciales.",
+        "Prueba de compresión para evaluar el rendimiento.",
+        "Optimización de potencia y eficiencia."
+      ],
+      "highlight": "Mantén tu motor en condiciones óptimas."
+    },
+    {
+      "title": "ABC de Frenos",
+      "type": "image",
+      "image": "/assets/images/services/frenos.jpg",
+      "description": [
+        "Inspección de pastillas, discos y líquido de frenos.",
+        "Cambio de componentes desgastados.",
+        "Purga de sistema hidráulico.",
+        "Revisión de ABS y sensores electrónicos.",
+        "Prueba de frenado en pista.",
+        "Garantía de frenado seguro y preciso."
+      ],
+      "highlight": "Tu seguridad empieza con un buen sistema de frenos."
+    },
+    {
+      "title": "Reparaciones Generales",
+      "type": "image",
+      "image": "/assets/images/services/reparaciones.jpg",
+      "description": [
+        "Corrección de fallas mecánicas y eléctricas.",
+        "Reparación de suspensión, dirección y transmisión.",
+        "Cambio de empaques, retenedores y juntas.",
+        "Soldaduras y ajustes estructurales.",
+        "Solución de fugas y ruidos anómalos.",
+        "Servicio completo con repuestos de calidad."
+      ],
+      "highlight": "Reparamos todo tipo de vehículos y marcas."
+    },
+    {
+      "title": "Mantenimientos Preventivos y Correctivos",
+      "type": "image",
+      "image": "/assets/images/services/mantenimientos.jpg",
+      "description": [
+        "Planificación de mantenimiento según kilometraje.",
+        "Revisión de sistemas eléctricos y electrónicos.",
+        "Control de suspensión, dirección y escape.",
+        "Cambio de filtros, aceites y líquidos.",
+        "Verificación de neumáticos y alineación.",
+        "Entrega del vehículo con reporte técnico."
+      ],
+      "highlight": "Prevenir fallas es ahorrar tiempo y dinero."
+    },
+    {
+      "title": "Rastreo Satelital y Diagnóstico Electrónico",
+      "type": "image",
+      "image": "/assets/images/services/rastreo.jpg",
+      "description": [
+        "Instalación de equipos GPS de última generación.",
+        "Monitoreo en tiempo real 24/7.",
+        "Control remoto de apagado de motor.",
+        "Lectura de sensores y módulos electrónicos.",
+        "Reportes de ruta y comportamiento de conducción.",
+        "Integración con app móvil para usuarios."
+      ],
+      "highlight": "Tecnología que protege tu inversión."
+    }
+  ],
+  "education": [
+    {
+      "title": "Experiencia y Trayectoria",
+      "date": "Más de 12 años en el sector",
+      "details": [
+        "Atención personalizada con diagnóstico preciso.",
+        "Equipo técnico especializado en mecánica automotriz.",
+        "Experiencia en marcas nacionales e internacionales.",
+        "Soluciones rápidas y efectivas para cada cliente.",
+        "Reputación respaldada por nuestros clientes.",
+        "Compromiso con la calidad y la honestidad."
+      ]
+    },
+    {
+      "title": "Tecnología y Diagnóstico Avanzado",
+      "date": "Equipos de última generación",
+      "details": [
+        "Lectura de fallas electrónicas con scanner automotriz.",
+        "Software actualizado para todas las marcas.",
+        "Pruebas de rendimiento y emisiones.",
+        "Control preciso en tiempo real.",
+        "Optimización del consumo de combustible.",
+        "Mantenimiento preventivo basado en datos."
+      ]
+    },
+    {
+      "title": "Calidad Garantizada",
+      "date": "Confianza en cada servicio",
+      "details": [
+        "Repuestos originales y garantizados.",
+        "Supervisión constante de cada trabajo.",
+        "Protocolos de seguridad y limpieza.",
+        "Garantía de satisfacción al cliente.",
+        "Cumplimiento de tiempos de entrega.",
+        "Atención post-servicio para fidelización."
+      ]
+    },
+    {
+      "title": "Valores y Compromiso",
+      "date": "Nuestra filosofía de trabajo",
+      "details": [
+        "Honestidad y transparencia en los diagnósticos.",
+        "Trato cordial y profesional.",
+        "Precios justos sin cobros ocultos.",
+        "Cumplimiento en plazos y presupuestos.",
+        "Responsabilidad ambiental y social.",
+        "Mejora continua en procesos y atención."
+      ]
+    },
+    {
+      "title": "Atención Integral",
+      "date": "Soluciones completas",
+      "details": [
+        "Mecánica general y mantenimiento total.",
+        "Asesoría técnica personalizada.",
+        "Revisión precompra de vehículos usados.",
+        "Servicio a domicilio para emergencias.",
+        "Seguimiento de historial del vehículo.",
+        "Compromiso con la seguridad del cliente."
+      ]
+    }
+  ],
+  "slides": [
+    { "image": "/assets/images/slides/slide1.jpg", "title": "Mecánica de Precisión" },
+    { "image": "/assets/images/slides/slide2.jpg", "title": "Tecnología y Confianza" },
+    { "image": "/assets/images/slides/slide3.jpg", "title": "Experiencia Multimarca" },
+    { "image": "/assets/images/slides/slide4.jpg", "title": "Diagnóstico Electrónico" },
+    { "image": "/assets/images/slides/slide5.jpg", "title": "Soluciones Rápidas y Efectivas" }
+  ],
+  "testimonials": [
+    {
+      "image": "/assets/images/testimonials/test1.jpg",
+      "name": "Carlos Herrera",
+      "title": "Cliente frecuente",
+      "message": "Excelente atención y profesionalismo. Mi vehículo quedó como nuevo.",
+      "category": "Clientes"
+    },
+    {
+      "image": "/assets/images/testimonials/test2.jpg",
+      "name": "María López",
+      "title": "Propietaria de vehículo SUV",
+      "message": "Diagnóstico rápido y servicio confiable. Totalmente recomendados.",
+      "category": "Clientes"
+    },
+    {
+      "image": "/assets/images/testimonials/test3.jpg",
+      "name": "Juan Torres",
+      "title": "Cliente corporativo",
+      "message": "Mantenimiento de flota impecable, siempre cumplen los tiempos acordados.",
+      "category": "Empresas"
+    }
+  ],
+  "banks": [
+    {
+      "name": "Banco Pichincha",
+      "logo": "pichincha.png",
+      "instructions": "Realizar transferencia a la siguiente cuenta:",
+      "details": [
+        { "label": "Titular", "value": "Torque Taller" },
+        { "label": "Número de Cuenta", "value": "1234567890" },
+        { "label": "Tipo de Cuenta", "value": "AHORROS" },
+        { "label": "No. Identificación", "value": "1799999999" }
+      ]
+    }
+  ],
+  "gallery": [
+    { "image": "/assets/images/gallery/img1.jpg", "title": "Mantenimiento Preventivo", "text": "Cada detalle cuenta en el cuidado de tu vehículo." },
+    { "image": "/assets/images/gallery/img2.jpg", "title": "Reparaciones", "text": "Diagnóstico preciso y soluciones duraderas." },
+    { "image": "/assets/images/gallery/img3.jpg", "title": "ABC de Motor", "text": "Potencia y rendimiento como el primer día." },
+    { "image": "/assets/images/gallery/img4.jpg", "title": "ABC de Frenos", "text": "Seguridad en cada frenada." },
+    { "image": "/assets/images/gallery/img5.jpg", "title": "Tecnología Satelital", "text": "Monitoreo constante para tu tranquilidad." }
+  ],
+  "profileGallery": [
+    { "image": "/assets/images/gallery/img1.jpg", "title": "Nuestro Taller" },
+    { "image": "/assets/images/gallery/img2.jpg", "title": "Atención Personalizada" },
+    { "image": "/assets/images/gallery/img3.jpg", "title": "Tecnología y Precisión" },
+    { "image": "/assets/images/gallery/img4.jpg", "title": "Equipo Profesional" }
+  ]
+}
